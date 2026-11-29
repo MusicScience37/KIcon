@@ -4,7 +4,7 @@ My icon.
 
 ## Repositories
 
-- [GitLab](https://gitlab.com/MusicScience37/kicon)
+- [GitLab](https://gitlab.com/MusicScience37Projects/documents/kicon)
 - [GitHub](https://github.com/MusicScience37/KIcon) (Mirror)
 
 ## Copyright

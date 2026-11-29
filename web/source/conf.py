@@ -33,7 +33,7 @@ html_theme_options = {
     },
     "pygments_light_style": "gruvbox-light",
     "pygments_dark_style": "native",
-    "repository_url": "https://gitlab.com/MusicScience37/kicon",
+    "repository_url": "https://gitlab.com/MusicScience37Projects/documents/kicon",
     "use_repository_button": True,
     "use_source_button": True,
     "path_to_docs": "web/source",
